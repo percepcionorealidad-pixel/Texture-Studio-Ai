@@ -1,0 +1,7 @@
+{
+  "name": "Texture Studio AI",
+  "description": "An advanced design tool to generate professional text and images with 24 custom textures, metallic gradients, and professional color theory integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
